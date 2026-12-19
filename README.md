@@ -1,3 +1,8 @@
+<!-- curated-import -->
+> **Curated import:** Originally created by [@thorchh](https://github.com/thorchh) in [thorchh/agent-starter](https://github.com/thorchh/agent-starter). Imported under the **MIT** license with the original commit history, license, and credits preserved.
+
+---
+
 <div align="center">
 
 <!-- Add hero image here: .github/images/hero.png -->
